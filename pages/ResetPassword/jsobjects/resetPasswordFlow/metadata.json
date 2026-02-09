@@ -1,0 +1,11 @@
+{
+  "gitSyncId": "69836313ff1b45029d1c44d1_701d1ffe-3b47-4b6f-bf9d-b81152b38f5d",
+  "id": "ResetPassword_resetPasswordFlow",
+  "unpublishedCollection": {
+    "name": "resetPasswordFlow",
+    "pageId": "ResetPassword",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": []
+  }
+}

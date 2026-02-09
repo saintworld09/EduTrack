@@ -1,0 +1,11 @@
+{
+  "gitSyncId": "69836313ff1b45029d1c44d1_4eb4e05b-4a2f-4b4c-86ab-aea73f3ae2af",
+  "id": "Login_forgotPasswordFlow",
+  "unpublishedCollection": {
+    "name": "forgotPasswordFlow",
+    "pageId": "Login",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": []
+  }
+}

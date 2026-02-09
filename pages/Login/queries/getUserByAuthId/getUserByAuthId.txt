@@ -1,0 +1,11 @@
+SELECT
+  id,
+  auth_user_id,
+  role,
+  status,
+  school_id,
+  full_name,
+  email
+FROM public."Users"
+WHERE email = {{ appsmith.user.email }}
+LIMIT 1;

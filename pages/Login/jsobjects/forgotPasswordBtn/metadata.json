@@ -1,0 +1,11 @@
+{
+  "gitSyncId": "69836313ff1b45029d1c44d1_02f41bca-68b7-411f-b29d-c710f6994141",
+  "id": "Login_forgotPasswordBtn",
+  "unpublishedCollection": {
+    "name": "forgotPasswordBtn",
+    "pageId": "Login",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": []
+  }
+}

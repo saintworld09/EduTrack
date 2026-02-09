@@ -1,0 +1,11 @@
+{
+  "gitSyncId": "69836313ff1b45029d1c44d1_05ad8efa-9ec8-4c6d-b661-44cc5c4da7ca",
+  "id": "Login_loginFlow",
+  "unpublishedCollection": {
+    "name": "loginFlow",
+    "pageId": "Login",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": []
+  }
+}

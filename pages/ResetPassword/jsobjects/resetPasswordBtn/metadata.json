@@ -1,0 +1,11 @@
+{
+  "gitSyncId": "69836313ff1b45029d1c44d1_1c272fc7-ce2e-4517-a454-c5a5f8c1679e",
+  "id": "ResetPassword_resetPasswordBtn",
+  "unpublishedCollection": {
+    "name": "resetPasswordBtn",
+    "pageId": "ResetPassword",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": []
+  }
+}

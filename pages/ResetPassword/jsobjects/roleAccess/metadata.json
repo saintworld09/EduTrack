@@ -1,0 +1,11 @@
+{
+  "gitSyncId": "69836313ff1b45029d1c44d1_1b5030c3-5aec-4e69-9a9e-45577941c411",
+  "id": "ResetPassword_roleAccess",
+  "unpublishedCollection": {
+    "name": "roleAccess",
+    "pageId": "ResetPassword",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": []
+  }
+}

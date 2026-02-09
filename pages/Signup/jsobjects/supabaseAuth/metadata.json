@@ -1,0 +1,11 @@
+{
+  "gitSyncId": "69836313ff1b45029d1c44d1_8085aaea-61df-4cb1-9a4e-23bd9133f148",
+  "id": "Signup_supabaseAuth",
+  "unpublishedCollection": {
+    "name": "supabaseAuth",
+    "pageId": "Signup",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": []
+  }
+}

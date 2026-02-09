@@ -1,0 +1,20 @@
+{
+  "gitSyncId": "69836313ff1b45029d1c44d1_d3678857-5ce5-4007-ac1b-4a497ddd882d",
+  "id": "ResetPassword_config",
+  "unpublishedCollection": {
+    "name": "config",
+    "pageId": "ResetPassword",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "SUPABASE_URL",
+        "value": "\"https://kxvhxewgtgbrhqytmevr.supabase.co\""
+      },
+      {
+        "name": "SUPABASE_ANON_KEY",
+        "value": "\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imt4dmh4ZXdndGdicmhxeXRtZXZyIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Njk3ODE0ODAsImV4cCI6MjA4NTM1NzQ4MH0.F3bnCNrHBMhJr0q73EnBHQUProobuOawHipkfOM41sk\""
+      }
+    ]
+  }
+}
